@@ -1,0 +1,20 @@
+h1 {
+    color: gold;
+    background-color: black;
+    font-style: bold;
+}
+.one {
+    color:gray;
+    background-color: rgb(240, 205, 6); font-size: xx-large;
+}
+.two{
+    color: brown;
+    background-color: grey;
+}
+.three{
+    color: lightcoral;
+    background-color: navajowhite;
+}
+.four   {
+    background-color: black;color: white;
+}
